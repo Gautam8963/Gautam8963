@@ -1,95 +1,82 @@
-<h1 align='center'>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3F00F7&random=false&width=600&lines=%F0%9F%91%8B+Hey%2C+I'm+Gautam!+Welcome+to+my+GitHub+Profile+%F0%9F%8C%9F" alt="Typing SVG" />
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=900&color=7C3AED&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Gautam+%F0%9F%91%8B;Full-Stack+MERN+%2B+Generative+AI+Developer;Building+real-time+apps+and+AI+tools" alt="Typing SVG" />
 </h1>
-
-<h3 align="center">
-  A Passionate Full-Stack MERN Developer from India <img src="https://static.vecteezy.com/system/resources/previews/011/571/519/original/circle-flag-of-india-free-png.png" alt="India Flag" width="25" />
-</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Gautam8963&style=flat-square&color=blue" alt="Profile Views" />
+  <a href="https://github.com/anuraghazra/github-readme-stats"><img height="20" src="https://img.shields.io/badge/Profile%20Stats-enabled-%237C3AED?style=flat-square" alt="Stats Badge"/></a>
+  <a href="https://github.com/ryo-ma/github-profile-trophy"><img height="20" src="https://img.shields.io/badge/Trophies-on-%23FF6B6B?style=flat-square" alt="Trophy Badge"/></a>
 </p>
-
----
 
 <img src="https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/banner.png" alt="Full Stack Developer Banner" />
 
 ---
 
-## 🚀 Current Focus
+## 🚀 What I'm Doing
 
-- 🔭 Building and collaborating on **impactful full-stack projects**.
-- 🏫 Learning & mastering **MERN Full Stack Development**.
-- 🤝 Open to **collaborations** in real-time apps, APIs, and open-source.
+- 🔭 Shipping impactful, production-grade full-stack projects with modern UX and real-time features.  
+- 🧪 Prototyping AI-driven utilities: web summarizers, smart assistants, and RAG-powered knowledge tools.  
+- 🤝 Available for collaborations on realtime apps, APIs, and open-source initiatives.  
 
 ---
 
 ## 🌐 Portfolio & Reach
 
-- 💻 Explore my portfolio: [Gautam's Portfolio](https://portfolio-gautam-phi.vercel.app/)  
-- 💬 Ask me about: *Frontend, MERN Stack, Real-Time Apps, DSA*
-- ❤️ Love discussing **innovative tech solutions & creative UI design**
+- 🌎 Portfolio: https://portfolio-gautam-phi.vercel.app/  
+- 💬 Ask me about: MERN Stack, Real-Time Apps (Socket.IO), REST APIs, DSA.  
+- 🎨 Passionate about clean UI, DX, and performance-first architecture.  
 
 ---
 
-## 🏆 Notable Projects
+## 🧩 Featured Projects
 
-| Project | Highlights |
-|---------|------------|
-| **[Sudh-Bhojan]([https://github.com/Gautam8963/Sudh-Bhojan](https://github.com/Gautam8963/Sudh-Bhojan)** | 🍔 Full-stack food delivery platform with real-time order tracking like Swiggy. MERN stack, Redux, secure payments, and 40% faster load times. |
-| **[Connectify]([https://github.com/Gautam8963/Connectify-backend](https://github.com/Gautam8963/Connectify-backend)** | 💬 Real-time messaging app using React, Node.js, and Socket.IO. JWT auth, image uploads, typing indicators, and instant updates. |
-| **[Dev Competition Hub]([https://github.com/Gautam8963/Dev-Competitions-Hub](https://github.com/Gautam8963/Dev-Competitions-Hub)** | 📅 Coding contest aggregator with APIs from Codeforces, CodeChef, LeetCode, and Devpost. Filtering, reminders, and email notifications. |
-
----
-
-## 🧠 Competitive Coding
-
-- 🟡 **LeetCode:** [Profile](https://leetcode.com/u/noobcodder02/)  
-- 🟢 **GeeksforGeeks:** [Profile](https://www.geeksforgeeks.org/user/gautamd3lvv/)  
-- 📜 **Certifications:** HackerRank – DSA, SQL  
-- 📝 **Solved:** 250+ DSA Questions  
+| Project | What it does |
+|--------|---------------|
+| [Sudh-Bhojan](https://github.com/Gautam8963/Sudh-Bhojan) | 🍔 Full-stack food delivery app with live order tracking (Swiggy-like), optimized bundling, secure payments, and ~40% faster loads. |
+| [Connectify](https://github.com/Gautam8963/Connectify-backend) | 💬 Realtime chat with Socket.IO, JWT auth, image upload, typing indicators, and instant updates across clients. |
+| [Dev Competitions Hub](https://github.com/Gautam8963/Dev-Competitions-Hub) | 🗓️ Contest aggregator leveraging Codeforces, CodeChef, LeetCode, Devpost APIs; filters, reminders, and email alerts. |
 
 ---
 
-## 📫 Contact Me
+## 🧠 Competitive Programming
 
-- 📧 Email: [gautamdhodi02@gmail.com](mailto:gautamdhodi02@gmail.com)  
-- 💼 LinkedIn: [@GautamDhodi](https://www.linkedin.com/in/gautam-dhodi-848567237/)  
-- 🐦 Twitter: [@GautamDhodi1](https://x.com/GautamDhodi1)  
+- 🟡 LeetCode: https://leetcode.com/u/noobcodder02/  
+- 🟢 GeeksforGeeks: https://www.geeksforgeeks.org/user/gautamd3lvv/  
+- 🧾 Certifications: HackerRank (DSA, SQL)  
+- 📈 Solved: 250+ DSA problems  
 
 ---
 
-## ♨ Languages and Tools
+## 🛠️ Tech Stack
 
 <details>
-  <summary>🧪 Tech Stack Badges</summary>
+<summary><b>Core</b></summary>
 
-  <br/>
+- Languages: C, C++, Java, JavaScript, Python, HTML5, CSS3  
+- Frontend: React, Redux/RTK, Tailwind CSS, Bootstrap, DaisyUI, Responsive Design  
+- Backend: Node.js, Express.js, REST APIs, Microservices basics  
+- Databases: MongoDB, MySQL, schema design, indexing, query optimization  
+- Dev Tools: Git, GitHub, VS Code, Postman, npm, Webpack  
+- Cloud & Deployment: AWS, Heroku, Netlify, Docker (basics)  
+- Auth & Security: JWT, OAuth, bcrypt, sessions, API hardening  
+- Realtime: Socket.IO, WebSockets, SSE  
+</details>
 
-  **Programming Languages:** C, C++, Java, JavaScript, Python, HTML5, CSS3  
+<details>
+<summary><b>Generative AI</b></summary>
 
-  **Frontend Technologies:** React.js, Redux, Tailwind CSS, Bootstrap, DaisyUI, Responsive Design  
-
-  **Backend Technologies:** Node.js, Express.js, RESTful APIs, Microservices Architecture  
-
-  **Databases:** MongoDB, MySQL, Database Design, Query Optimization  
-
-  **Development Tools:** Git, GitHub, VS Code, Postman, npm, Webpack  
-
-  **Cloud & Deployment:** AWS, Heroku, Netlify, Docker Basics  
-
-  **Authentication & Security:** JWT, OAuth, bcrypt, Session Management, API Security  
-
-  **Real-time Technologies:** Socket.IO, WebSockets, Server-Sent Events  
-
+- Frameworks & Libraries: LangChain, LangGraph, LlamaIndex, Transformers (Hugging Face)  
+- Models & Providers: OpenAI, Ollama (local LLMs), Hugging Face Hub  
+- Retrieval & Vector DBs: RAG pipelines, FAISS, Pinecone, Qdrant (as needed)  
+- Tooling: Prompt engineering, evaluation, context windows, chunking, reranking  
 </details>
 
 ---
 
-## 📊 GitHub Stats & Popular Repositories
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gautam8963&show_icons=true&theme=radical&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Gautam8963&show_icons=true&theme=radical&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
 </p>
 
 <p align="center">
@@ -99,12 +86,20 @@
 
 ---
 
-## 🏆 GitHub Trophy Cabinet
+## 🏆 Trophies
 
 <p align="center">
-  <img width="98%" src="https://github-profile-trophy.vercel.app/?username=Gautam8963&row=4&theme=onedark&no-frame=true&title=Stars,Followers,Commits,PullRequest,Reviews,Repositories,Issues" alt="Trophies" />
+  <img width="98%" src="https://github-profile-trophy.vercel.app/?username=Gautam8963&row=4&theme=onedark&no-frame=true&title=Stars,Followers,Commits,PullRequest,Reviews,Repositories,Issues" alt="Trophies"/>
 </p>
 
 ---
 
-> 💬 Let’s connect & create something awesome — whether it’s **code, design, or innovation**, I’m ready for the challenge!
+## 📫 Connect
+
+- 📧 Email: gautamdhodi02@gmail.com  
+- 💼 LinkedIn: https://www.linkedin.com/in/gautam-dhodi-848567237/  
+- 🐦 Twitter: https://x.com/GautamDhodi1  
+
+---
+
+> Let’s build something meaningful—real-time experiences, AI-powered features, and delightful interfaces.  
